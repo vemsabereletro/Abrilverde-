@@ -1,0 +1,177 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4fcf4;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* Header e Navegação */
+header {
+    background: linear-gradient(rgba(0, 50, 0, 0.7), rgba(0, 50, 0, 0.7)), url('https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); /* Imagem de fundo industrial */
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: #2ecc71;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #2ecc71;
+}
+
+.hero {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+/* Seções */
+h2 {
+    font-size: 2.5rem;
+    color: #1b5e20;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.bg-light {
+    background-color: #e8f5e9;
+}
+
+.bg-dark {
+    background-color: #1b5e20;
+}
+
+.text-white {
+    color: white;
+}
+
+/* Cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-top: 5px solid #2ecc71;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #2e7d32;
+}
+
+/* Lista de NRs */
+.nr-list {
+    margin-top: 30px;
+}
+
+.nr-item {
+    background: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 5px solid #2ecc71;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.autores {
+    margin: 20px 0;
+}
+
+.autores span {
+    margin: 0 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.autores i {
+    color: #2ecc71;
+    margin-right: 5px;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 20px;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .container {
+        width: 90%;
+    }
+}
